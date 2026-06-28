@@ -1,3 +1,12 @@
-[submodule "app/src/main/cpp/OpenXR-SDK"]
-	path = app/src/main/cpp/OpenXR-SDK
-	url = https://github.com/KhronosGroup/OpenXR-SDK.git
+[submodule "app"]
+	path = app
+	url = git@github.com:xiaohuihuiold/winlator-app.git
+	branch = main
+[submodule "vortek"]
+	path = vortek
+	url = https://github.com/brunodev85/vortek
+	branch = main
+[submodule "gladio"]
+	path = gladio
+	url = https://github.com/brunodev85/gladio
+	branch = main
